@@ -4,6 +4,8 @@ A full-viewport, interactive sports-car configurator for the fictional **VANTA R
 
 The application runs inside a single fixed viewport with scripted camera zooms, canvas-processed wheel/caliper separation, radial circle-reveal masks, and a 1-deep queued state machine.
 
+<img width="1919" height="890" alt="image" src="https://github.com/user-attachments/assets/e2ec0c91-f61c-4b16-afa3-f70d27a07430" />
+
 ---
 
 ## Features
