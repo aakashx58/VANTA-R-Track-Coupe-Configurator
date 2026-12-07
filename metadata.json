@@ -1,0 +1,6 @@
+{
+  "name": "VANTA R — Track Coupe Configurator",
+  "description": "Four-step interactive sports-car configurator for the VANTA R track coupe with scripted camera, wheel-spin, and circle-reveal transitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
